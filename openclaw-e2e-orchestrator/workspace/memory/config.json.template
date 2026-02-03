@@ -1,0 +1,33 @@
+{
+  "repoPath": "/path/to/your/project",
+  "remoteName": "origin",
+  "mainBranch": "main",
+  "triggerKeyword": "fai test",
+  "successKeyword": "ok",
+  "failureKeyword": "test falliti",
+  "maxIterations": 10,
+  "iterationTimeoutMinutes": 30,
+  "totalTimeoutHours": 8,
+  "baseURL": "http://localhost:8081",
+  "apiURL": "http://localhost:3001",
+  "testUsers": {
+    "owner": {
+      "phone": "+390001000001",
+      "otp": "123456",
+      "role": "OWNER"
+    },
+    "admin": {
+      "phone": "+390001000002",
+      "otp": "123456",
+      "role": "ADMIN"
+    }
+  },
+  "notifications": {
+    "enabled": false,
+    "channel": "slack",
+    "webhook": ""
+  },
+  "autoMerge": false,
+  "screenshotOnError": true,
+  "screenshotOnSuccess": false
+}
